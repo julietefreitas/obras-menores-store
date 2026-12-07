@@ -1,0 +1,1 @@
+DROP POLICY IF EXISTS "Public read generated-portraits" ON storage.objects;

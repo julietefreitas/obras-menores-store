@@ -1,0 +1,25 @@
+project_id = "ovolopwsqughenrurjqu"
+
+[functions.create-order]
+verify_jwt = false
+
+[functions.yampi-webhook]
+verify_jwt = false
+
+[functions.generate-portrait]
+verify_jwt = false
+
+[functions.upscale-portrait]
+verify_jwt = false
+
+[functions.replicate-webhook]
+verify_jwt = false
+
+[functions.start-payment]
+verify_jwt = false
+
+[functions.enhance-face]
+verify_jwt = false
+
+[functions.start-cart-payment]
+verify_jwt = false
